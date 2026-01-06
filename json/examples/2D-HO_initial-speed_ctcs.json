@@ -1,0 +1,61 @@
+{
+  "run":
+  {
+    "RunID": 4,
+    "scheme": "CTCS"
+  },
+
+  "time":
+  {
+    "t0": 0,
+    "tf": 10,
+    "dt": 0.000025
+  },
+
+  "space":
+  {
+    "x":
+    {
+      "n_x": 101,
+      "xmin": -10.0,
+      "xmax": 10.0
+    },
+    "y":
+    {
+      "n_y": 101,
+      "ymin": -10.0,
+      "ymax": 10.0
+    }
+  },
+
+  "gaussian":
+  {
+    "parameters":
+    {
+      "x0": 0,
+      "y0": 0,
+      "w": 2.06,
+      "kx": 10,
+      "ky": 10
+    }
+  },
+
+  "potential":
+  {
+    "potential_image": null,
+    "potential_type": "quadratic",
+    "terms":
+    [
+      {
+        "variable": "x",
+        "power": 2,
+        "coefficient": 0.11111111111
+      },
+      {
+        "variable": "y",
+        "power": 2,
+        "coefficient": 0.11111111111
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+# Éditeurs et environnements de développement
+.vscode/
+.clangd
+.DS_Store
+.env
+.config
+
+# Fichiers binaires et objets compilés
+bin/
+build/
+dist/
+out/
+
+# Tests et fichiers générés
+*tests.cpp
+*.o
+
+# Documentation générée
+doc/html/
+doc/latex/
+
+# Sauvegardes et fichiers temporaires
+astyle/bak/*
+
+# Fichiers liés à SWIG et Python
+*_wrap.*
+solver.o
+prsa_solver.py
+psi.py
+psi.o
+__pycache__/
+package*/
+
+# Fichiers VTK
+*.vti
+*.pvd
+*.vts
+*.vtr
+*.pvsm
+
+# Fichiers spécifiques à Docker
+Dockerfile
+docker-compose.yml
+st*.sh
+
+# Fichiers de test en Python
+test_mongodb.py
+plot.py
+test_db.py
+test_numpy.py
+
+# Tout ce qu'est relatif au dossier output
+output/template
+output/vtk_animations/*
+output/README.md
+output/vtk_animations/*.png
+output/norm_graphics/*.png
+
+# Autres fichiers spécifiques au projet
+armanpy_test
+todo.md
+mongo-data
+usage_mongo.md
+*.pixil
+json/examples/images/prsa.png
+json/examples/images/prsa_bruh.png
+json/examples/Multiple-2D-HO.json

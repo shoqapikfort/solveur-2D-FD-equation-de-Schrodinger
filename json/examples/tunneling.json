@@ -1,0 +1,53 @@
+{
+  "run":
+  {
+    "RunID": 6,
+    "scheme": "CTCS"
+  },
+
+  "time":
+  {
+    "t0": 0,
+    "tf": 10,
+    "dt": 0.005
+  },
+
+  "space":
+  {
+    "x":
+    {
+      "n_x": 101,
+      "xmin": -10.0,
+      "xmax": 10.0
+    },
+    "y":
+    {
+      "n_y": 101,
+      "ymin": -10.0,
+      "ymax": 10.0
+    }
+  },
+
+  "gaussian":
+  {
+    "parameters":
+    {
+      "x0": 0,
+      "y0": -5,
+      "w": 2,
+      "kx": 0,
+      "ky": 2
+    }
+  },
+
+  "potential":
+  {
+    "potential_image": "json/examples/images/tunneling.png",
+    "terms":
+    {
+      "vmin": 0,
+      "vmax": 10
+    },
+    "potential_type": null
+  }
+}

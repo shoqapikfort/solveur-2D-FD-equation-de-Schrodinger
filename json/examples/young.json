@@ -1,0 +1,53 @@
+{
+  "run":
+  {
+    "RunID": 5,
+    "scheme": "BTCS"
+  },
+
+  "time":
+  {
+    "t0": 0,
+    "tf": 7,
+    "dt": 0.0005
+  },
+
+  "space":
+  {
+    "x":
+    {
+      "n_x": 101,
+      "xmin": -10.0,
+      "xmax": 10.0
+    },
+    "y":
+    {
+      "n_y": 101,
+      "ymin": -10.0,
+      "ymax": 10.0
+    }
+  },
+
+  "gaussian":
+  {
+    "parameters":
+    {
+      "x0": 0,
+      "y0": -5,
+      "w": 2,
+      "kx": 0,
+      "ky": 5
+    }
+  },
+
+  "potential":
+  {
+    "potential_image": "json/examples/images/slits.png",
+    "terms":
+    {
+      "vmin": 0,
+      "vmax": 100
+    },
+    "potential_type": null
+  }
+}

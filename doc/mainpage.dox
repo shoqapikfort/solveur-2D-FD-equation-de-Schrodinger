@@ -1,0 +1,32 @@
+/**
+ * @mainpage 2D-FD solver for the time-dependent non-relativistic Schrödinger equation project documentation
+ *
+ * @section intro_sec Introduction
+ *
+ * This project writes and uses a **2D-FD solver for the time-dependent non-relativistic Schrödinger equation**.
+ *
+ * @section dependencies_sec Dependencies
+ * - **C++11**;
+ *   - [**Armadillo**](<https://arma.sourceforge.net>);
+ *   - [**Boost**](<https://www.boost.org>);
+ *   - [**CxxTest**](<https://github.com/CxxTest/cxxtest>);
+ * - [**Python3**](<https://www.python.org>) (3.10>=);
+ *   - [**matplotlib**](<https://pypi.org/project/matplotlib/>);
+ *   - [**NumPy**](<https://numpy.org>);
+ *   - [**PIL**](<https://he-arc.github.io/livre-python/pillow/index.html>);
+ *   - [**pyevtk**](<https://pypi.org/project/pyevtk/>);
+ *   - [**PyMongo**](<https://api.mongodb.com/python/current/>);
+ *   - [**setuptools**](<https://pypi.org/project/setuptools/>);
+ *   - [**socket**](<https://docs.python.org/fr/3/library/socket.html>);
+ *   - [**vtk**](<https://pypi.org/project/vtk/>);
+ * - [**Swig**](<https://swig.org>);
+ * - [**MongoDB**](<https://www.mongodb.com>);
+ * - [**Paraview**](<https://www.paraview.org>);
+ * - [**vtk**](<https://www.vtk.org>);
+ *
+ * @section build_sec Build and Usage
+ * To build the project, run the command `make build`.
+ * To execute the program, use the command `./bin/main <options>`.
+ * For running tests, run the command `make test` and use the command `./bin/tests`.
+ *
+ */
